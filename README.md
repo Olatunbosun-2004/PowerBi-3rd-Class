@@ -72,7 +72,7 @@ The dashboard also features interactive Country and Continent slicers for explor
 
 ## Project Files
 
-- [View Power BI Dashboard (PDF)](Power%20Bi%20class_3%20(4).pdf)
+- [View Power BI Dashboard (PDF)](earthquake_dashboard.pdf)
 - [Download Dataset (CSV)](earthquake_data%20(1).csv)
 - [View Dashboard Preview (PNG)](earthquake_dashboard_preview.png)
 
