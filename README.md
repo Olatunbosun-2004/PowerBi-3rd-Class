@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![Earthquake Analysis Dashboard](dashboard_preview.png)
+![Earthquake Analysis Dashboard](earthquake_dashboard_preview.png)
 
 ## Project Overview
 
